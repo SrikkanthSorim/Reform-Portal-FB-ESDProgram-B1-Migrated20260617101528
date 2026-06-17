@@ -40,19 +40,22 @@ public class InterestAreaService {
 	}
 
 	
-	public  InterestArea addInterestArea( InterestArea angle) {
+	public InterestArea addInterestArea( InterestArea angle) {
+        Objects.requireNonNull(angle, "angle cannot be null");
 		return repository.save(angle);
 		
 
 	}
 	
-	public  String deleteInterestAreaByid(Long id) {
+	public String deleteInterestAreaByid(Long id) {
+        Objects.requireNonNull(id, "id cannot be null");
 		 repository.deleteById(id);
 		 return "deleted";
 	}
 	
 
-	public  InterestArea updateInterestArea(InterestArea newAngle ,Long id) {
+	public InterestArea updateInterestArea(InterestArea newAngle ,Long id) {
+        Objects.requireNonNull(newAngle, "newAngle cannot be null");
 		
 		  log.info("Updating the record for id "+ id + " Customer " + newAngle.toString()) ;
 		 

@@ -33,20 +33,23 @@ public class AngelDataService {
 	}
 
 */
-	public  String addAngelData( AngelData angeldata) {
+	public String addAngelData( AngelData angeldata) {
+        Objects.requireNonNull(angeldata, "angeldata cannot be null");
 		repository.save(angeldata);
 		return "Angel Data Save ";
 
 
 	}
 
-/**	public  String deleteAngelDataByid(Long id) {
+/**	public String deleteAngelDataByid(Long id) {
+        Objects.requireNonNull(id, "id cannot be null");
 		 repository.deleteById(id);
 		 return "deleted";
 	}
 
 
-	public  Angle updateAngle(Angle newAngle ,Long id) {
+	public Angle updateAngle(Angle newAngle ,Long id) {
+        Objects.requireNonNull(newAngle, "newAngle cannot be null");
 
 		  log.info("Updating the record for id "+ id + " Customer " + newAngle.toString()) ;
 

@@ -17,6 +17,7 @@ public class UserDataService {
 	
 	
 	public String addUserData(UserData userdata) {
+        Objects.requireNonNull(userdata, "userdata cannot be null");
 	repository.save(userdata);
 	return "User Data Saved";
 		

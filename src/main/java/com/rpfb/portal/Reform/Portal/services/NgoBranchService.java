@@ -16,6 +16,7 @@ public class NgoBranchService {
 		
 		
 		public String addNgoBranch(NgoBranch ngobranch) {
+        Objects.requireNonNull(ngobranch, "ngobranch cannot be null");
 		repository.save(ngobranch);
 		return "Ngo Branch Saved";
 		
